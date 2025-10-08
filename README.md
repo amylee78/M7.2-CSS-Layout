@@ -1,5 +1,5 @@
 # My exiciting website
- A similar layout to the birdwatching website, it uses html and css to create anavebar and two colomns with content and photos on the left. This website use css rules like  flexbox, grid, floating, and postioning.
+ A similar layout to the birdwatching website, it uses html and css to create a nav bar and two colomns with content and photos on the left. This website use css rules like  flexbox, grid, floating, and postioning.
 
 ## Getting Started
 
